@@ -1,8 +1,8 @@
-import User from "../models/user";
+import User from "./customer.model";
 import bcrypt from "bcryptjs";
-import { sendOTP } from "../midlewares/mailer";
-import { createJWT } from "../midlewares/jwtActions";
-import { generateOTP, deleteOTP, getOtpByEmail } from "./otpService";
+import { sendOTP } from "../../midlewares/mailer";
+import { createJWT } from "../../midlewares/jwtActions";
+import { generateOTP, deleteOTP, getOtpByEmail } from "../Otp/otpService";
 
 const salt = bcrypt.genSaltSync(10);
 

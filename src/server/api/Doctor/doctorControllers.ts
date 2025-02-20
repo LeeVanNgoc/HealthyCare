@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import {createDoctor, deletedoctor, editDoctor, getAllDoctorsById} from '../services/doctorService'
+import {createDoctor, deletedoctor, editDoctor, getAllDoctorsById} from './doctorService'
 
 const handleCreateDoctor = async (req: Request, res: Response) => {
 	const data = req.body;

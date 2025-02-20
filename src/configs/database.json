@@ -1,0 +1,11 @@
+{
+  "development": {
+    "username": "Lee",
+    "password": "123456aA@",
+    "database": "healthycare",
+    "host": "127.0.0.1",
+    "port": 3406,
+    "dialect": "mysql",
+    "operatorsAliases": false
+  }
+}

@@ -1,5 +1,5 @@
 import { Model, DataTypes } from "sequelize";
-import sequelize from "../configs/connectDB";
+import sequelize from "../../../configs/connectDB";
 
 class Otp extends Model {
   public id!: number;

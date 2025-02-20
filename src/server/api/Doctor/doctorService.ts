@@ -1,5 +1,5 @@
 
-import Doctor from '../models/doctor';
+import Doctor from './doctor';
 import bcrypt from 'bcryptjs';
 
 const salt = bcrypt.genSaltSync(10);

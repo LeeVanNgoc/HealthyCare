@@ -1,5 +1,5 @@
 import express from "express";
-import userController from "../controllers/userControllers";
+import userController from "./customer.controller";
 import { Application } from "express-serve-static-core";
 
 const router = express.Router();
