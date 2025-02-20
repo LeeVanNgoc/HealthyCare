@@ -1,10 +1,7 @@
 import express, { Request, Response } from "express";
 import { connectDB } from "./configs/connectDB";
-import doctorRoutes from "./routes/doctorRouter";
-import userRoutes from "./routes/userRouter";
 import dotenv from "dotenv";
 import { Next } from "mysql2/typings/mysql/lib/parsers/typeCast";
-import otpRoutes from "./routes/otpRouter";
 dotenv.config();
 
 const app = express();
@@ -36,10 +33,6 @@ app.use(function (req: Request, res: Response, next: Next) {
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-
-userRoutes(app);
-doctorRoutes(app);
-otpRoutes(app);
 
 connectDB();
 

@@ -1,5 +1,5 @@
 import express from "express";
-import otpController from "../controllers/otpController";
+import otpController from "./otpController";
 import { Application } from "express-serve-static-core";
 
 const router = express.Router();

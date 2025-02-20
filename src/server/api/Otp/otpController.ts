@@ -1,5 +1,5 @@
 import { Request, Response } from "express";
-import { generateOTP, deleteOTP, getOtpByEmail } from "../services/otpService";
+import { generateOTP, deleteOTP, getOtpByEmail } from "./otpService";
 
 const handleGenerateOtp = async (req: Request, res: Response) => {
   const userEmail = req.query.userEmail as string;

@@ -1,4 +1,4 @@
-import Otp from "../models/otp";
+import Otp from "./otp";
 
 export const generateOTP = async (userEmail: string, otpCode: string) => {
   try {

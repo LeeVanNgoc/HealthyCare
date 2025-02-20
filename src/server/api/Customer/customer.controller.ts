@@ -7,7 +7,7 @@ import {
   loginAPI,
   getOTPRequestPasswords,
   requestPasswords,
-} from "../services/userService";
+} from "./userService";
 
 const handleCreateUser = async (req: Request, res: Response) => {
   const data = req.body;
